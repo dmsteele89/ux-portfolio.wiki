@@ -1,3 +1,5 @@
+![Duncan Steele](         ux-portfolio/me.jpg       )
+
 # 300 Word Bio
 
 Duncan Steele is a Graphic Designer currently attending his fifth year at Eastern Washington University, having graduated from their Running Start program with a 4.0, and is now studying Visual Communication Design and User Experience. He is currently the primary designer for the Jonah Project, battling for freedom in Spokane, Washington. Alongside design, he works security at events in and around Spokane, as well as unpaid jobs for the Jonah Project. 
