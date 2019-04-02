@@ -1,4 +1,4 @@
-![Duncan Steele](         ux-portfolio/me.jpg       )
+![Duncan Steele](https://github.com/dmsteele89/ux-portfolio/blob/master/me.jpg?raw=true)
 
 # 300 Word Bio
 
