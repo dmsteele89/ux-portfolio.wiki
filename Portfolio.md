@@ -22,4 +22,4 @@ This is short, a bio, the reason for the rest of this.
 * UX1 Heuristic App Reconstruction
 * UX2 Inland Northwest Website
 * UX2 Bespoke Dashboard
-* VCD2 City Guidebook
+* Trinity Baptist Website
