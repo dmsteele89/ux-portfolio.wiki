@@ -5,7 +5,7 @@ Duncan Steele is a Graphic Designer currently attending his fifth year at Easter
 
 When not at work or school, Duncan spends much of his time playing online games and volunteering with different organizations around Spokane, such as the Jonah Project, where he does volunteer design work. He spent over ten years as a student at a local AWANA club and completed every level. Duncan has now been the acting Game Director for the past two and a half years. At the time of him taking on that role, he was the youngest Game Director in the region. During the summer, Duncan takes on the role of Camp Counselor for the Washington Air National Guard Youth program.
 
-As a designer, Duncan values honesty, transparency, and integrity. He strives to be the best option available to anyone who needs design work done.
+As a designer, Duncan values honesty, transparency, and integrity. He strives to be the best option available to anyone who needs design work.
 
 # 150 Word Bio
 
