@@ -16,5 +16,5 @@ As a designer, Duncan values honesty, transparency, and integrity. He strives to
 
 
 # Elevator Pitch
-
+I am a graphic designer who puts strong emphasis on User Experience. I operate under a set of morals that define my interactions with clients, with transparency and integrity being the primary focus.
 
