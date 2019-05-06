@@ -14,15 +14,17 @@ The Home screen does not feature a “continue watching” section, forcing the 
 ## Heuristic 7: Flexibility and Efficiency of Use
 The home screen does not feature a way to easily sort through genres. Instead of a convenient list or drop-down menu, the user is forced to scroll through row after row of shows and movies that do not fit their preferences in order to find a single genre. This violates Heuristic 7 by slowing down the user’s navigation of the app and making the experience less efficient.
 
+![Amazon Video](https://cdn-images-1.medium.com/max/800/1*R62KgB9GF6KMVCy39MR9Mg.png)
 
 ## Heuristic 1: Visibility of System Status
 The main navigation menu of the app does not display the page that the user is currently on. This leads to redundancy, as the user will occasionally unwittingly reload the page they were already viewing.
 
-
+![Amazon Video](https://cdn-images-1.medium.com/max/800/1*3r6NRBSzABmQp7BNsQAokg.png)
 
 ## Heuristic 1: Flexibility and Efficiency of Use
 The button to assign filters to a search does not have any sort of label and very closely resembles the button for the main navigation tab for the entire app. If the user wanted to filter their search results, they may have to resort to a “trial and error” method of button pressing, which slows down the user.
 
+![Amazon Video](https://cdn-images-1.medium.com/max/800/1*3iVLzFdeet2a1tkyBgNVXA.png)
 
 ## Heuristic 4: Consistency and Standards
 When pressed, the button used to filter search results is labeled “refine”. While there is nothing inherently wrong with this choice of a label, it is a word that the general public may not be as familiar with as they would be if the tab were labeled “filter” or “advanced search”. This could result in confusion, thereby limiting usability of the search functions.
