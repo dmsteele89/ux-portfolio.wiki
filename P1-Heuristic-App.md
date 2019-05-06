@@ -9,6 +9,7 @@ The goal of this case study is to highlight some issues with the current version
 Heuristic 6: Recognition rather than Recall
 The Home screen does not feature a “continue watching” section, forcing the user to search through hundreds of shows and movies to find what the user is looking for. This is in violation of Heuristic 6 because it forces the user to recall information related to their target show in order to continue watching at a later date.
 
+![Amazon Video](https://cdn-images-1.medium.com/max/800/1*E4Czf9NLrc2kSufaF_3U4w.png)
 
 Heuristic 7: Flexibility and Efficiency of Use
 The home screen does not feature a way to easily sort through genres. Instead of a convenient list or drop-down menu, the user is forced to scroll through row after row of shows and movies that do not fit their preferences in order to find a single genre. This violates Heuristic 7 by slowing down the user’s navigation of the app and making the experience less efficient.
