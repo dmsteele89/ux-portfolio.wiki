@@ -4,7 +4,7 @@ Nov 26, 2018
 
 The goal of this case study is to highlight some issues with the current version of the Amazon Prime Video app and to offer solutions to the most glaring problems.
 
-https://cdn-images-1.medium.com/max/800/1*9HjzHhadSE_OQvnH6lChzA.png
+![Amazon Video](https://cdn-images-1.medium.com/max/800/1*9HjzHhadSE_OQvnH6lChzA.png)
 
 Heuristic 6: Recognition rather than Recall
 The Home screen does not feature a “continue watching” section, forcing the user to search through hundreds of shows and movies to find what the user is looking for. This is in violation of Heuristic 6 because it forces the user to recall information related to their target show in order to continue watching at a later date.
