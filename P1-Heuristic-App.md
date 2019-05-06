@@ -68,21 +68,27 @@ This is another minor edit. The term “refine”, which is currently used to la
 
 # Redesigns
 
+![Redesigns](https://cdn-images-1.medium.com/max/800/1*VogJX6GG5Ar4onvOnSiDOA.png)
+
 ## Redesign #1
 This redesign did not take much work, as my biggest issue with the app is easily corrected by adding a category to the “Home” screen that would allow the user to continue watching shows or movies, rather than having to search the whole app. I attempted to use the same typeface that Amazon used originally, drawing from Amazon’s design guidelines. In practice, all the typefaces would be the same as the original.
 
+![User Flows](https://cdn-images-1.medium.com/max/800/1*3s65CGaseyf7kRH8CC_unQ.png)
 
 ## Redesign #2
 The second redesign aims to make finding new shows or movies easier by adding a genre filter to the home screen. This tab was already present in the search results page, so I decided to reuse that tab to maintain consistency. I added the button to access the filter tab into the light blue strip because I wanted the button to be clear and easily located while not adding any extra weight to the page. My choice of filler genres in the tab would be replaced by genres fitting the user’s watch history, with less watched genres moving towards the bottom of the list.
 
+![User Flows](https://cdn-images-1.medium.com/max/800/1*k-AZ28IyEnQPkfRfQzvkwQ.png)
 
 ## Redesign #3
 This redesign is a solution to the app’s lack of visibility of system status. I thought it was less than ideal to have the page you are currently viewing not be highlighted in any way and still be clickable. I opted to use the same method of visibility as the tabs at the top of the “Home” page in an effort to remain consistent. While it isn’t possible to see what the buttons do in screenshots, the highlighted button would no longer be clickable, removing redundant reloading.
 
+![User Flows](https://cdn-images-1.medium.com/max/800/1*w-hfEqDuVbPrDT5MGTmc7Q.png)
 
 ## Redesign #4
 Another simple change, this redesign removes some risk of confusion with the search filter function, as well as making the nav bar appear more symmetrical. I chose to apply the term “filter” rather than anything else because it is the most instantly recognizable, fit best in that place, and best describes the function it serves.
 
+![User Flows](https://cdn-images-1.medium.com/max/800/1*PdKujQd_RGMv6jrc4kQODA.png)
 
 ## Redesign #5
-This redesign is a follow up to the #4. The tab used to filter a search was titled “refine” which, while accurate, is not a term that is instantly recognized by most. I changed it to “filter results” so as the remain consistent with the button that had to be pressed to activate this tab. By using “filter” again, it makes the tab feel connected to the button it is accessed by.
+This redesign is a follow up to the #4. The tab used to filter a search was titled “refine” which, while accurate, is not a term that is instantly recognized by most. I changed it to “filter results” so as the remain consistent with the button that had to be pressed to activate this tab. By using “filter” again, it makes the tab feel connected to the button that accesses it.
