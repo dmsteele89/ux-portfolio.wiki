@@ -5,7 +5,6 @@ Duncan Steele is a Graphic Designer currently attending his fifth year at Easter
 
 As a designer, Duncan values transparency and integrity. He operates under a code that he refers to in his interactions with prospective clients.
 
-
 When not at work or school, Duncan spends much of his time volunteering with different organizations around Spokane, such as the Jonah Project, where he volunteers his design skills. During the summer, Duncan takes on the role of Camp Counselor for the Washington Air National Guard Youth program.
 
 # 150 Word Bio
